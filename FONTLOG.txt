@@ -44,6 +44,55 @@ lettertype of the early 20th century.
 ChangeLog
 ---------
 
+2026 December 23 (Peter Bengtson) SemiBold and ExtraBold, version 1.1
+
+    * In both italics, i and j have no dot after an f, whose ball ends
+      where the dot would be: fi could be read as fï. The text itself
+      stays the same, so it can be searched and copied. In Turkish,
+      Azerbaijani and Crimean Tatar, where the dot tells two letters
+      apart, it stays.
+
+    * The f's of the italics join in every language. In text marked as
+      German or Polish they stood apart. The f with a dot above, U+1E1F,
+      is the new f too.
+
+    * Letters that touch are kerned apart in Greek and Cyrillic as well
+      as in Latin, and in small capitals. In 1.0 this went for the most
+      common Latin letters.
+
+    * Some accents stood too close: the caron of U+0165 in ExtraBold
+      Italic, and the circumflex on the Greek capitals upsilon, omicron
+      and omega, which touched the breathing under it. They, and some
+      rarer characters in several pieces, have their white back.
+
+    * The flat, natural and sharp are kerned with every letter.
+
+    * All four styles have hints, for screens with few pixels to a
+      letter.
+
+    * The fonts state their weight and the average width of their
+      characters correctly, and that SemiBold and ExtraBold are the
+      upright styles of their families.
+
+    * Some faults in Old Standard 2.7 are put right in the four new
+      styles. Its own four are unchanged.
+
+      -- Characters whose width didn't suit them, so that they were
+         printed over what follows: the digraph U+01C4 and those like it,
+         and in ExtraBold Italic Roman numerals, Greek capitals with
+         accents, fractions and some punctuation, 189 characters in all.
+
+      -- Features that were missing from text marked with its language:
+         small capitals in German, Polish, Dutch, Romanian and Serbian,
+         accents in Dutch, and kerning, accents and most other features
+         in Polish.
+
+      -- In SemiBold, the old-style 6 is used with the other old-style
+         figures. In ExtraBold, brackets and signs can be raised and
+         lowered, and Greek capital iota with breve and with macron have
+         each other's place no more. In the italics, small capitals are
+         made of Greek upsilon and iota with dieresis and accent.
+
 2026 December 23 (Peter Bengtson) SemiBold and ExtraBold, version 1.0,
 made from Old Standard version 2.7
 

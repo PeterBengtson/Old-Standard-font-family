@@ -29,7 +29,7 @@ The ExtraBold is for titles, and for words that have to be very small, such as t
 | **ExtraBold** | 800 | `OldStandard-ExtraBold.otf` | New, made from the Bold |
 | **ExtraBold Italic** | 800 | `OldStandard-ExtraBoldItalic.otf` | New, made from the Bold Italic |
 
-The four new styles are at version 1.0, made from Old Standard 2.7. [`FONTLOG.txt`](FONTLOG.txt) says what each version brings. A release never changes once it's out, so a score or a book can always be opened again with the version it was set in.
+The four new styles are at version 1.1, made from Old Standard 2.7. [`FONTLOG.txt`](FONTLOG.txt) says what each version brings. A release never changes once it's out, so a score or a book can always be opened again with the version it was set in.
 
 Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and published [on CTAN](https://ctan.org/pkg/oldstandard), and that's where to look for new versions of its own four styles. The four new ones aren't part of that package, so any faults in them are mine, not theirs.
 
@@ -76,11 +76,11 @@ The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraB
 
 **The heights.** A stroke that grows on all sides makes the whole letter taller. That is taken back, so the baseline, the x-height, the capitals and the descenders are where they were.
 
-**The space between the letters.** Each letter gets as much more room as its strokes have gained, so the white between the letters is Old Standard's own. In the ExtraBold and its italic the letters stand closer, by half of that gain. Those that would then touch, such as f and h in *aufhören*, are kerned back to the distance they have in Old Standard.
+**The space between the letters.** Each letter gets as much more room as its strokes have gained, so the white between the letters is Old Standard's own. In the ExtraBold and its italic the letters stand closer, by half of that gain. Letters that would then touch, such as f and h in *aufhören*, are kerned back to the distance they have in Old Standard, in Greek and Cyrillic as well as in Latin.
 
 **The accents and the dots.** When both a letter and its accent grow, the white between them shrinks, and small accents soon run into their letters. So in more than 700 accented letters of each style the accents are moved away again, upwards above the letter and downwards below it, and one upon the other where there are two, until the white is what it was. This goes for the dots of ä, ö and ü as for any other accent. The points where programs attach separate accents move with them. The dots of i and j stay at their height.
 
-**The italic f.** It's drawn after the forte of Steinberg's [Bravura](https://github.com/steinbergmedia/bravura), with its stem thinned to suit the letters around it. Its distance to the other letters was measured and corrected pair by pair, close to 600 pairs in the SemiBold Italic and 700 in the ExtraBold Italic. Two or more f's in a row share one bar, however many they are.
+**The italic f.** It's drawn after the forte of Steinberg's [Bravura](https://github.com/steinbergmedia/bravura), with its stem thinned to suit the letters around it. Its distance to the other letters was measured and corrected pair by pair, more than 1,300 pairs in the SemiBold Italic and 1,500 in the ExtraBold Italic. Two or more f's in a row share one bar, however many they are. An i or a j after an f has no dot, since the ball of the f ends where the dot would be, and *fi* could be read as *fï*. In Turkish, where the dot tells two letters apart, it stays.
 
 ![The new italic f, one to six in a row with one bar running through them, and in the words affettuoso, offertorio, sforzando, soffocato and fine](img/italic-f.png)
 
@@ -96,7 +96,11 @@ The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraB
 
 **The curves.** Thickening leaves an outline of many short pieces, which looks slightly angular when it's enlarged. So every curve is drawn again with a few long ones, always within 3 thousandths of the em of the computed line. Straight lines and corners stay where they are.
 
-**Every character checked.** Each character is compared with Old Standard's own by measurement: whether strokes have met or a white has closed, and whether the narrowest white has become too narrow. Those where something had changed have been looked at one by one, enlarged.
+**Hints.** On a screen with few pixels to a letter, one stem can come out two pixels wide and the next one three. Hints tell the computer where the stems are, so that they come out alike. They're made from the finished outlines with Adobe's font tools, and the outlines stay as they are.
+
+**Old Standard's own faults.** Going through every character has turned up a few faults in Old Standard's files. Some characters have a width that doesn't suit them, such as the Roman numerals of the Bold Italic, so that they're printed over what follows. And in text marked as German, Polish or Dutch some features are missing, small capitals among them. These are put right in the new styles, and [`FONTLOG.txt`](FONTLOG.txt) lists them. Old Standard's own four styles are here as they were published.
+
+**Every character checked.** Each character is compared with Old Standard's own by measurement: whether strokes have met or a white has closed, and whether the narrowest white has become too narrow. Then all of them have been looked at, each beside Old Standard's own.
 
 Each new style has every character and every typographic feature of the style it's made from, small capitals among them.
 
