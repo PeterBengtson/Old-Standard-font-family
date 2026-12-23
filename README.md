@@ -1,8 +1,16 @@
 # Old Standard font family
 
-Old Standard is Alexey Kryukov's revival of the roman that most books were printed in around 1900. This is the family in eight styles: Old Standard's own Regular and Bold, each with its italic, and four heavier ones made from them, a SemiBold and an ExtraBold, each with an italic.
+[Old Standard](https://ctan.org/pkg/oldstandard) is Alexey Kryukov's revival of the roman that most books were printed in around 1900. This is the family in eight styles: Old Standard's own Regular and Bold, each with its italic, and four heavier ones made from them, a SemiBold and an ExtraBold, each with an italic.
 
-The heavier styles were made for music, where the words stand beside stave lines, stems and noteheads, and Old Standard's thin strokes are too faint. They're just as useful for any other text that's small or has to be darker.
+![The eight styles, each named in itself: Regular, Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold and ExtraBold Italic](img/eight-styles.png)
+
+The heavier styles were made for music, where the words stand beside stave lines, stems and noteheads, and Old Standard's thin strokes are too faint. They're inspired by Đuro Živković's [Old Music Standard](https://notat.io/viewtopic.php?t=786), and they're just as useful for any other text that's small or has to be darker.
+
+![The first line of Schubert's Der Leiermann twice, with its words in Old Standard's own styles, and in the SemiBold, the SemiBold Italic and the ExtraBold](img/in-music.png)
+
+![The letters a, e and g enlarged, and a text at 10 and 7.5 points, in the Regular and in the SemiBold](img/small-text.png)
+
+[`Old-Standard-showcase.pdf`](Old-Standard-showcase.pdf) shows the whole family on seven pages, to look at or to print.
 
 | Style | Weight | File | |
 | --- | --- | --- | --- |
@@ -19,15 +27,15 @@ Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and pu
 
 ## How it came about
 
-In December 2026 I was looking for a text font for [Ooloi](https://www.ooloi.org), the music notation software I'm writing. Times is so common that nobody sees it any more. I wanted something slightly old-fashioned, a serif that could have stood in a score by Strauss or Schönberg, and the search led to [Old Standard](https://www.ooloi.org/home/old-standard). It's contemporary with many of the plates I take as models, it has Greek and Cyrillic as well as Latin, and it's free.
+In December 2026 I was looking for a text font for [Ooloi](https://www.ooloi.org), the music notation software I'm writing. Times is so common that nobody sees it any more. I wanted something slightly old-fashioned, a serif that could have stood in a score by Strauss or Schönberg, and the search led to Old Standard, which I [wrote about on the Ooloi blog](https://www.ooloi.org/home/old-standard). It's contemporary with many of the plates I take as models, it has Greek and Cyrillic as well as Latin, and it's free.
 
 It's also light. Roland Gurt, who knows the old plates, pointed out that a font's regular weight is mostly thinner than what suits a well-balanced page of music, and that a medium or a semibold may do better. A few days later came another pointer from Roland, to Old Music Standard.
 
-Djuro Zivkovic made Old Music Standard and [shared it on NOTATIO](https://notat.io/viewtopic.php?t=786), the forum for music notation, in 2021. It's Old Standard with heavier strokes, for expression marks and the other words of a score, and with the italic f redrawn to look like the forte of the music. He had seen what Old Standard needed to be usable for music, and the engravers on the forum took to it at once.
+Đuro Živković made Old Music Standard and [shared it on NOTATIO](https://notat.io/viewtopic.php?t=786), the forum for music notation, in 2021. It's Old Standard with heavier strokes, for expression marks and the other words of a score, and with the italic f redrawn to look like the forte of the music. He had seen what Old Standard needed to be usable for music, and the engravers on the forum took to it at once.
 
 In typographical terms, what he had made was a SemiBold. That gave me the idea of doing it properly, as a complete family: a SemiBold and an ExtraBold, each with an italic, named as Old Standard's own styles are and with every character they have. The new styles are made afresh from Old Standard and nothing is copied from Old Music Standard's files, but the idea of a heavier Old Standard for music, with an f to match, is his.
 
-I've decided to bundle the whole family with Ooloi and to make it the default font for text there. It has a home of its own here because it's useful outside Ooloi too, and not only for music.
+I've decided to bundle the whole family with [Ooloi](https://www.ooloi.org) and to make it the default font for text there; how Ooloi works is described in [its documentation](https://github.com/PeterBengtson/Ooloi-docs). The family has a home of its own here because it's useful outside Ooloi too, and not only for music.
 
 Peter Bengtson
 
@@ -37,31 +45,50 @@ Install the eight `.otf` files as you would any other fonts. Some programs then 
 
 The bold that goes with the SemiBold is the ExtraBold. Choose it by name: a program's button for bold doesn't lead to it from the SemiBold.
 
-If you already have Old Standard installed, you only need the four new files. Google Fonts' Old Standard TT is another build, with a family name of its own, so it doesn't join these.
+If you already have Old Standard installed, you only need the four new files. Google Fonts' [Old Standard TT](https://fonts.google.com/specimen/Old+Standard+TT) is another build, with a family name of its own, so it doesn't join these.
 
-## How the new styles differ from Old Standard
+## How the new styles were made
 
-- **The strokes** are thicker, by 26 thousandths of the em in the SemiBold and the ExtraBold, 30 in the SemiBold Italic and 20 in the ExtraBold Italic. The baseline, the x-height, the capitals and the descenders are where they were.
-- **The space between the letters** is Old Standard's own in the SemiBold and its italic. In the ExtraBold and its italic the letters stand closer, by half of what the strokes have gained.
-- **The accents** keep Old Standard's distance from their letters, so they reach a little higher above a letter and a little lower below it.
-- **The italic f** is drawn after the forte of Steinberg's Bravura, with a thinner stem. Two or more f's in a row share one bar, however many they are.
+They're computed from Old Standard's own outlines, so that every character is treated alike, from A to the rarest Greek letter. Making strokes thicker is the easy part. Most of the work has been in matching the weight Đuro chose, and in keeping everything around the strokes as it should be.
+
+**The weight.** Đuro's letters were measured and compared with Old Standard's: the stem of the l, the thick and the thin strokes of the o, the bar of the H and the width of the n. The strokes were then thickened by the amount that brings the stems to the same weight, which is 26 thousandths of the em in the SemiBold and 30 in its italic. In thousandths of the em:
+
+| | Stem of l | Thick of o | Thin of o | Bar of H | Width of n |
+| --- | --- | --- | --- | --- | --- |
+| Old Standard Regular | 72.0 | 88 | 24 | 32 | 540 |
+| Old Music Standard Regular | 98.0 | 113 | 51 | 63 | 564 |
+| **SemiBold** | 98.0 | 114 | 48 | 55 | 566 |
+| Old Standard Italic | 66.9 | 72 | 24 | 32 | 572 |
+| Old Music Standard Italic | 98.1 | 102 | 55 | 46 | 604 |
+| **SemiBold Italic** | 98.5 | 102 | 51 | 58 | 602 |
+
+The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraBold Italic its Bold Italic made 20 heavier.
+
+**The heights.** A stroke that grows on all sides makes the whole letter taller. That is taken back, so the baseline, the x-height, the capitals and the descenders are where they were.
+
+**The space between the letters.** Each letter gets as much more room as its strokes have gained, so the white between the letters is Old Standard's own. In the ExtraBold and its italic the letters stand closer, by half of that gain.
+
+**The accents and the dots.** When both a letter and its accent grow, the white between them shrinks, and small accents soon run into their letters. So in more than 700 accented letters of each style the accents are moved away again, upwards above the letter and downwards below it, and one upon the other where there are two, until the white is what it was. This goes for the dots of ä, ö and ü as for any other accent. The points where programs attach separate accents move with them. The dots of i and j stay at their height.
+
+**The italic f.** It's drawn after the forte of Steinberg's [Bravura](https://github.com/steinbergmedia/bravura), with its stem thinned to suit the letters around it. Its distance to the other letters was measured and corrected pair by pair, close to 600 pairs in the SemiBold Italic and 700 in the ExtraBold Italic. Two or more f's in a row share one bar, however many they are.
+
+![The new italic f, one to six in a row with one bar running through them, and in the words affettuoso, offertorio, sforzando, soffocato and fine](img/italic-f.png)
+
+**What can't be computed.** Every character is compared with Old Standard's own, to find those whose strokes have met, whose white has closed or whose narrowest gap has become too narrow. Those need a human eye, and are corrected by hand.
 
 Each new style has every character and every typographic feature of the style it's made from, small capitals among them.
 
-## What isn't finished
-
-- In some characters the thicker strokes, or two accents side by side, have come too close or met. This concerns 661 characters in one style or more, 182 of them in common use.
-- ♭, ♯ and ♮ are missing, as they are in Old Standard.
-- The new styles still state Old Standard's version number, 2.7a, and its line height.
+![Names and sentences in Czech, Polish, French, Icelandic, Serbian, Swedish, Russian and ancient Greek](img/languages.png)
 
 ## Licence
 
-The fonts are under the SIL Open Font License 1.1. You may use them for anything, print with them, embed them in documents, change them and pass them on, but not sell them by themselves. [`OFL.txt`](OFL.txt) has the licence and the copyright notices, and has to go with the fonts wherever they go. [`FONTLOG.txt`](FONTLOG.txt) has the history of Old Standard, with the new styles at the top.
+The fonts are under the [SIL Open Font License](https://openfontlicense.org) 1.1. You may use them for anything, print with them, embed them in documents, change them and pass them on, but not sell them by themselves. [`OFL.txt`](OFL.txt) has the licence and the copyright notices, and has to go with the fonts wherever they go. [`FONTLOG.txt`](FONTLOG.txt) has the history of Old Standard, with the new styles at the top.
 
 ## Credits
 
-- **Alexey Kryukov** designed Old Standard.
+- **Alexey Kryukov** designed [Old Standard](https://ctan.org/pkg/oldstandard).
 - **Robert Alessi** and **Antonis Tsolomitis** have revised and extended it since, and maintain it.
-- **Djuro Zivkovic** made Old Music Standard, the inspiration for the new styles.
+- **Đuro Živković** made [Old Music Standard](https://notat.io/viewtopic.php?t=786), the inspiration for the new styles.
 - **Roland Gurt** saw that text in music needs more weight, and pointed the way to Old Music Standard.
-- **Steinberg Media Technologies** made Bravura, whose forte the new italic f comes from.
+- **Steinberg Media Technologies** made [Bravura](https://github.com/steinbergmedia/bravura), whose forte the new italic f comes from.
+- **Peter Bengtson** made the four new styles, for [Ooloi](https://www.ooloi.org).

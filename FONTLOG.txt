@@ -52,6 +52,10 @@ version 2.7
       (weight 800), made from Bold and BoldItalic. Old Standard's own
       four styles are unchanged.
 
+    * They are inspired by Đuro Živković's Old Music Standard (2021),
+      which is Old Standard made heavier for use in music, with an
+      italic f after the forte. Nothing is copied from its files.
+
     * Every stroke is thicker: by 26 units in SemiBold and ExtraBold,
       30 in SemiBold Italic and 20 in ExtraBold Italic. The baseline,
       x-height, capitals and descenders are where they were, and the
@@ -64,9 +68,6 @@ version 2.7
       Any number of f's in a row have one bar running through them. The
       ligatures of f with i, l and j are replaced by the letters
       themselves, side by side.
-
-    * Not corrected yet: characters in which the thicker strokes, or
-      accents side by side, have come close or met.
 
 2023 December 12 (Robert Alessi, Antonis Tsolomitis) version 2.7
     * Added OldStandard-Math.
@@ -405,3 +406,8 @@ D: Current maintainer of Old Standard
 N: Peter Bengtson
 W: https://www.ooloi.org
 D: SemiBold and ExtraBold, each with an italic
+
+N: Đuro Živković
+W: https://notat.io/viewtopic.php?t=786
+D: Designer of Old Music Standard, the inspiration for SemiBold and
+   ExtraBold

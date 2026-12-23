@@ -16,6 +16,9 @@ without Reserved Font Names.
 Copyright (c) 2023, Antonis Tsolomitis <atsol@aegean.gr>,
 without Reserved Font Names.
 
+Copyright (c) 2026, Peter Bengtson,
+without Reserved Font Names (SemiBold and ExtraBold, each with an italic).
+
 Copyright (c) 2015, Steinberg Media Technologies GmbH (http://www.steinberg.net/),
 with Reserved Font Name "Bravura" (the f of the SemiBold Italic and the ExtraBold Italic).
 
