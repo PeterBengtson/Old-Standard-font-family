@@ -29,7 +29,7 @@ The ExtraBold is for titles, and for words that have to be very small, such as t
 | **ExtraBold** | 800 | `OldStandard-ExtraBold.otf` | New, made from the Bold |
 | **ExtraBold Italic** | 800 | `OldStandard-ExtraBoldItalic.otf` | New, made from the Bold Italic |
 
-The four new styles are at version 1.0, made from Old Standard 2.7. [`FONTLOG.txt`](FONTLOG.txt) says what each version brings.
+The four new styles are at version 1.0, made from Old Standard 2.7. The [release](https://github.com/PeterBengtson/Old-Standard-font-family/releases/tag/v1.0) has all eight styles and the licence in one zip file, and [`FONTLOG.txt`](FONTLOG.txt) says what each version brings.
 
 Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and published [on CTAN](https://ctan.org/pkg/oldstandard), and that's where to look for new versions of its own four styles. The four new ones aren't part of that package, so any faults in them are mine, not theirs.
 
