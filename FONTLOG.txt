@@ -73,7 +73,8 @@ made from Old Standard version 2.7
       larger, so that no accent is cut off.
 
     * The letters of ExtraBold and ExtraBold Italic stand closer, by
-      half of what the strokes have gained.
+      half of what the strokes have gained. Pairs that would then touch
+      are kerned back to the distance they have in Old Standard.
 
     * New f in both italics, after the forte of Steinberg's Bravura.
       Any number of f's in a row have one bar running through them. The

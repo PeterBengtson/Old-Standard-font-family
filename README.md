@@ -76,7 +76,7 @@ The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraB
 
 **The heights.** A stroke that grows on all sides makes the whole letter taller. That is taken back, so the baseline, the x-height, the capitals and the descenders are where they were.
 
-**The space between the letters.** Each letter gets as much more room as its strokes have gained, so the white between the letters is Old Standard's own. In the ExtraBold and its italic the letters stand closer, by half of that gain.
+**The space between the letters.** Each letter gets as much more room as its strokes have gained, so the white between the letters is Old Standard's own. In the ExtraBold and its italic the letters stand closer, by half of that gain. Those that would then touch, such as f and h in *aufhören*, are kerned back to the distance they have in Old Standard.
 
 **The accents and the dots.** When both a letter and its accent grow, the white between them shrinks, and small accents soon run into their letters. So in more than 700 accented letters of each style the accents are moved away again, upwards above the letter and downwards below it, and one upon the other where there are two, until the white is what it was. This goes for the dots of ä, ö and ü as for any other accent. The points where programs attach separate accents move with them. The dots of i and j stay at their height.
 
