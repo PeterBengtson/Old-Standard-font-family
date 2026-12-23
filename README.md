@@ -74,6 +74,10 @@ The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraB
 
 ![The new italic f, one to six in a row with one bar running through them, and in the words affettuoso, offertorio, sforzando, soffocato and fine](img/italic-f.png)
 
+**The flat, the natural and the sharp.** Old Standard has no ♭, ♮ or ♯, and a clarinet in B♭ needs one. Those of ten fonts were set beside the SemiBold, and Bravura's suit it best: their heavy strokes are nearly as thick as the letters'. They're made a little taller than the capitals, thickened to match each style, and kerned like the letters. In the italics they stand upright, as they do on the stave.
+
+![Clarinet in B♭, F♮ and C♯ minor in the four new styles](img/accidentals.png)
+
 **What can't be computed.** Every character is compared with Old Standard's own, to find those whose strokes have met, whose white has closed or whose narrowest gap has become too narrow. Those need a human eye, and are corrected by hand.
 
 Each new style has every character and every typographic feature of the style it's made from, small capitals among them.
@@ -90,5 +94,5 @@ The fonts are under the [SIL Open Font License](https://openfontlicense.org) 1.1
 - **Robert Alessi** and **Antonis Tsolomitis** have revised and extended it since, and maintain it.
 - **Đuro Živković** made [Old Music Standard](https://notat.io/viewtopic.php?t=786), the inspiration for the new styles.
 - **Roland Gurt** saw that text in music needs more weight, and pointed the way to Old Music Standard.
-- **Steinberg Media Technologies** made [Bravura](https://github.com/steinbergmedia/bravura), whose forte the new italic f comes from.
+- **Steinberg Media Technologies** made [Bravura](https://github.com/steinbergmedia/bravura), which the new italic f, the flat, the natural and the sharp come from.
 - **Peter Bengtson** made the four new styles, for [Ooloi](https://www.ooloi.org).

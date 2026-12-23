@@ -5,7 +5,8 @@ on CTAN.
 Old Standard SemiBold, SemiBold Italic, ExtraBold and ExtraBold Italic (OldStandard-SemiBold.otf,
 OldStandard-SemiBoldItalic.otf, OldStandard-ExtraBold.otf, OldStandard-ExtraBoldItalic.otf): a Modified
 Version of Old Standard 2.7, every stroke made thicker, the SemiBold from its Regular and the ExtraBold
-from its Bold. The f of these two italics is drawn after the forte of Bravura.
+from its Bold. The f of these two italics is drawn after the forte of Bravura, and the flat, the natural
+and the sharp of all four after Bravura's.
 
 Copyright (c) 2006-2011 Alexey Kryukov <amkryukov@gmail.com>,
 without Reserved Font Names.
@@ -20,7 +21,8 @@ Copyright (c) 2026, Peter Bengtson,
 without Reserved Font Names (SemiBold and ExtraBold, each with an italic).
 
 Copyright (c) 2015, Steinberg Media Technologies GmbH (http://www.steinberg.net/),
-with Reserved Font Name "Bravura" (the f of the SemiBold Italic and the ExtraBold Italic).
+with Reserved Font Name "Bravura" (the f of the SemiBold Italic and the ExtraBold Italic, and the flat,
+the natural and the sharp of SemiBold and ExtraBold, each with an italic).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

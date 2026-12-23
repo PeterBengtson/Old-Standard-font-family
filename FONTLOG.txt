@@ -69,6 +69,9 @@ version 2.7
       ligatures of f with i, l and j are replaced by the letters
       themselves, side by side.
 
+    * Added the musical flat, natural and sharp (U+266D to U+266F) in
+      all four new styles, after those of Bravura.
+
 2023 December 12 (Robert Alessi, Antonis Tsolomitis) version 2.7
     * Added OldStandard-Math.
     
