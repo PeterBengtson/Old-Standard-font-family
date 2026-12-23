@@ -29,7 +29,7 @@ The ExtraBold is for titles, and for words that have to be very small, such as t
 | **ExtraBold** | 800 | `OldStandard-ExtraBold.otf` | New, made from the Bold |
 | **ExtraBold Italic** | 800 | `OldStandard-ExtraBoldItalic.otf` | New, made from the Bold Italic |
 
-The four new styles are at version 1.0, made from Old Standard 2.7. The [release](https://github.com/PeterBengtson/Old-Standard-font-family/releases/tag/v1.0) has all eight styles and the licence in one zip file, and [`FONTLOG.txt`](FONTLOG.txt) says what each version brings.
+The four new styles are at version 1.0, made from Old Standard 2.7. [`FONTLOG.txt`](FONTLOG.txt) says what each version brings. A release never changes once it's out, so a score or a book can always be opened again with the version it was set in.
 
 Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and published [on CTAN](https://ctan.org/pkg/oldstandard), and that's where to look for new versions of its own four styles. The four new ones aren't part of that package, so any faults in them are mine, not theirs.
 
@@ -51,7 +51,7 @@ Peter Bengtson
 
 ## Installing and choosing the styles
 
-Install the eight `.otf` files as you would any other fonts. Some programs then show all of them under Old Standard. Those that only know four styles to a family should show three families: Old Standard, Old Standard SemiBold and Old Standard ExtraBold.
+Download the fonts from the [latest release](https://github.com/PeterBengtson/Old-Standard-font-family/releases/latest), unpack the file, and install the eight `.otf` files as you would any other fonts. Some programs then show all of them under Old Standard. Those that only know four styles to a family should show three families: Old Standard, Old Standard SemiBold and Old Standard ExtraBold.
 
 The bold that goes with the SemiBold is the ExtraBold. Choose it by name: a program's button for bold doesn't lead to it from the SemiBold.
 
