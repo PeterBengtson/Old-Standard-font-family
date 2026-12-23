@@ -4,13 +4,19 @@
 
 ![The eight styles, each named in itself: Regular, Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold and ExtraBold Italic](img/eight-styles.png)
 
-The heavier styles were made for music, where the words stand beside stave lines, stems and noteheads, and Old Standard's thin strokes are too faint. They're inspired by Đuro Živković's [Old Music Standard](https://notat.io/viewtopic.php?t=786), and they're just as useful for any other text that's small or has to be darker.
+The heavier styles were made for music, where the words stand beside stave lines, stems and noteheads, and Old Standard's thin strokes are too faint. They're inspired by Đuro Živković's [Old Music Standard](https://notat.io/viewtopic.php?t=786).
+
+They're for typographers as much as for engravers. Old Standard has never had a SemiBold, and its Regular is light for captions, footnotes and other small text. The new styles have the same Greek and Cyrillic, small capitals and other features as the ones they're made from, so they can be used wherever Old Standard can.
 
 ![The first line of Schubert's Der Leiermann twice, with its words in Old Standard's own styles, and in the SemiBold, the SemiBold Italic and the ExtraBold](img/in-music.png)
 
 ![The letters a, e and g enlarged, and a text at 10 and 7.5 points, in the Regular and in the SemiBold](img/small-text.png)
 
-[`Old-Standard-showcase.pdf`](Old-Standard-showcase.pdf) shows the whole family on seven pages, to look at or to print.
+The ExtraBold is for titles, and for words that have to be very small, such as the lyrics of a full score. At 7.5 points its stems are as thick on paper as the SemiBold's at 10.9, and at the same size a line of the one takes up almost exactly as much room as a line of the other.
+
+![The first line of Der Leiermann with its words at 7.5 points, in the SemiBold and in the ExtraBold, and below it two lines of the poem in both, at 9.4, 7.8, 6.2 and 4.7 points](img/very-small.png)
+
+[`Old-Standard-showcase.pdf`](Old-Standard-showcase.pdf) shows the whole family on eight pages, to look at or to print. Print it at 100 per cent to see the words at the sizes it gives.
 
 | Style | Weight | File | |
 | --- | --- | --- | --- |
@@ -22,6 +28,8 @@ The heavier styles were made for music, where the words stand beside stave lines
 | Bold Italic | 700 | `OldStandard-BoldItalic.otf` | Old Standard 2.7, unchanged |
 | **ExtraBold** | 800 | `OldStandard-ExtraBold.otf` | New, made from the Bold |
 | **ExtraBold Italic** | 800 | `OldStandard-ExtraBoldItalic.otf` | New, made from the Bold Italic |
+
+The four new styles are at version 1.0, made from Old Standard 2.7. [`FONTLOG.txt`](FONTLOG.txt) says what each version brings.
 
 Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and published [on CTAN](https://ctan.org/pkg/oldstandard), and that's where to look for new versions of its own four styles. The four new ones aren't part of that package, so any faults in them are mine, not theirs.
 
@@ -35,7 +43,9 @@ It's also light. Roland Gurt, who knows the old plates, pointed out that a font'
 
 In typographical terms, what he had made was a SemiBold. That gave me the idea of doing it properly, as a complete family: a SemiBold and an ExtraBold, each with an italic, named as Old Standard's own styles are and with every character they have. The new styles are made afresh from Old Standard and nothing is copied from Old Music Standard's files, but the idea of a heavier Old Standard for music, with an f to match, is his.
 
-I've decided to bundle the whole family with [Ooloi](https://www.ooloi.org) and to make it the default font for text there; how Ooloi works is described in [its documentation](https://github.com/PeterBengtson/Ooloi-docs). The family has a home of its own here because it's useful outside Ooloi too, and not only for music.
+None of this changes Old Music Standard. Scores and parts have been published with it, and they should look the same the next time they're opened. The new styles have names of their own, so both can be installed side by side.
+
+I've decided to bundle the whole family with [Ooloi](https://www.ooloi.org) and to make it the default font for text there; how Ooloi works is described in [its documentation](https://github.com/PeterBengtson/Ooloi-docs). So what Đuro began in 2021 is the basis of how words look in Ooloi. The family has a home of its own here because it's useful outside Ooloi too, and not only for music.
 
 Peter Bengtson
 
@@ -78,7 +88,15 @@ The ExtraBold is Old Standard's Bold made 26 thousandths heavier, and the ExtraB
 
 ![Clarinet in B♭, F♮ and C♯ minor in the four new styles](img/accidentals.png)
 
-**What can't be computed.** Every character is compared with Old Standard's own, to find those whose strokes have met, whose white has closed or whose narrowest gap has become too narrow. Those need a human eye, and are corrected by hand.
+**Where two strokes stand close.** A stroke that grows takes its room from the white beside it, and in a narrow place two strokes grow into the same white. The ball of the ß then touches its stem, and the two bars of the $ run together. So each edge grows by an amount of its own, in full where there's room, and less where it faces another edge closely. The shorter edge gives way, so that a long, straight stem stays straight, and a straight edge gives the same from end to end. Corners fill a little, as they do in any heavier letter.
+
+**Characters in several pieces.** The exclamation mark has its dot, the ő its two strokes, and quotation marks come in pairs. Each piece keeps its shape, and the pieces are moved apart until the white between them shows again. The two dots of a dieresis move together and stay level. Where moving pieces apart makes the character wider, its width in the line grows with it.
+
+**Small characters.** Raised and lowered letters and figures, and the figures of fractions, are so small that the full growth would fill them. They get 60 per cent of it. What stands inside a ring, such as the R of ®, also grows less than the ring around it, and is made a little smaller where it would still be too close.
+
+**The curves.** Thickening leaves an outline of many short pieces, which looks slightly angular when it's enlarged. So every curve is drawn again with a few long ones, always within 3 thousandths of the em of the computed line. Straight lines and corners stay where they are.
+
+**Every character checked.** Each character is compared with Old Standard's own by measurement: whether strokes have met or a white has closed, and whether the narrowest white has become too narrow. Those where something had changed have been looked at one by one, enlarged.
 
 Each new style has every character and every typographic feature of the style it's made from, small capitals among them.
 

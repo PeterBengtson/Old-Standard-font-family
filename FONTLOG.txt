@@ -44,8 +44,8 @@ lettertype of the early 20th century.
 ChangeLog
 ---------
 
-2026 December 23 (Peter Bengtson) SemiBold and ExtraBold, made from
-version 2.7
+2026 December 23 (Peter Bengtson) SemiBold and ExtraBold, version 1.0,
+made from Old Standard version 2.7
 
     * Added four styles: SemiBold and SemiBold Italic (weight 600),
       made from Regular and Italic, and ExtraBold and ExtraBold Italic
@@ -60,6 +60,17 @@ version 2.7
       30 in SemiBold Italic and 20 in ExtraBold Italic. The baseline,
       x-height, capitals and descenders are where they were, and the
       accents keep their distance from the letters.
+
+    * Where strokes stand close they grow by less, and the pieces of a
+      character are moved apart, so that the white between them stays
+      open. Raised and lowered characters, and fractions, get 60 per
+      cent of the growth.
+
+    * Every curve is drawn again with few points.
+
+    * All four new styles state the same line height, that of Old
+      Standard's Regular. The heights used for clipping on Windows are
+      larger, so that no accent is cut off.
 
     * The letters of ExtraBold and ExtraBold Italic stand closer, by
       half of what the strokes have gained.
