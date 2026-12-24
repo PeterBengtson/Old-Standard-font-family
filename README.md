@@ -35,7 +35,7 @@ Old Standard itself is maintained by Robert Alessi and Antonis Tsolomitis and pu
 
 ## How it came about
 
-In December 2026 I was looking for a text font for [Ooloi](https://www.ooloi.org), the music notation software I'm writing. Times is so common that nobody sees it any more. I wanted something slightly old-fashioned, a serif that could have stood in a score by Strauss or Schönberg, and the search led to Old Standard, which I [wrote about on the Ooloi blog](https://www.ooloi.org/home/old-standard). It's contemporary with many of the plates I take as models, it has Greek and Cyrillic as well as Latin, and it's free.
+In December 2026 I was looking for a text font for [Ooloi](https://www.ooloi.org), the music notation software I'm writing. Times is so common that nobody sees it any more. Working on Ooloi had made it clear to me that every good music font is an artistic statement in itself, and I wanted a serif that belongs with them, one that could have stood in a score by Strauss or Schönberg. The search led to Old Standard, which I [wrote about on the Ooloi blog](https://www.ooloi.org/home/old-standard). It's contemporary with many of the plates I take as models, it has Greek and Cyrillic as well as Latin, and it's free.
 
 It's also light. Roland Gurt, who knows the old plates, pointed out that a font's regular weight is mostly thinner than what suits a well-balanced page of music, and that a medium or a semibold may do better. A few days later came another pointer from Roland, to Old Music Standard.
 
